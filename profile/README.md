@@ -11,20 +11,20 @@
 
 ---
 
-EverestLab is self-hosted software for the infrastructure people click together: Proxmox, backup servers, network gear, NAS and containers. It records every change, shows what a planned change will affect, rehearses changes on a copy restored from your own backups, and proves that you can recover.
+EverestLab is self-hosted software for Proxmox VE and Proxmox Backup Server. Today it records what changed and when, and restores your backups in a sandbox to prove that they boot. Later it will show what a planned change affects and rehearse it on a copy restored from your own backups.
 
 It runs on your hardware and is operated by your own IT. Nothing is sent to us.
 
 ### The expedition
 
-| | Module | What it does |
-|---|---|---|
-| 📓 | **Logbook** | Read-only snapshots turned into one change timeline: what changed, when, and where |
-| 🫁 | **Oxygen Check** | Restores backups into an isolated network on a schedule and proves they boot |
-| 🌤️ | **Weather Window** | Before a change: what it affects, what to check, how to roll back |
-| 🧗 | **Rotation** | Tries a planned change on a sandbox copy restored from backup first |
-| ↩️ | **Turnaround** | A failed rehearsal says turn back, with the rollback ready |
-| 🏔️ | **Summit Report** | Signed evidence for auditors, insurers and NIS2 |
+| | Module | What it does | Status |
+|---|---|---|---|
+| 📓 | **Logbook** | Read-only snapshots turned into one change timeline: what changed, when, and where | works |
+| 🫁 | **Oxygen Check** | Restores backups into an isolated network on a schedule and proves they boot | works, early |
+| 🌤️ | **Weather Window** | Before a change: what it affects, what to check, how to roll back | planned |
+| 🧗 | **Rotation** | Tries a planned change on a sandbox copy restored from backup first | planned |
+| ↩️ | **Turnaround** | A failed rehearsal says turn back, with the rollback ready | planned |
+| 🏔️ | **Summit Report** | Signed evidence for auditors, insurers and NIS2 | next |
 
 ### Principles
 
@@ -32,8 +32,10 @@ It runs on your hardware and is operated by your own IT. Nothing is sent to us.
 
 ### Status
 
-Pre-alpha. Logbook for Proxmox VE and Proxmox Backup Server is in testing. Early access opens in 2027.
+Pre-alpha. Logbook and Oxygen Check run on one real cluster. A beta is planned for 2027.
 
 <p align="center">
   <a href="https://everestlab.ai">everestlab.ai</a> (coming soon) · <a href="mailto:hello@everestlab.ai">hello@everestlab.ai</a> · Built in Dublin, Ireland
 </p>
+
+<p align="center"><sub>Proxmox® is a registered trademark of Proxmox Server Solutions GmbH. EverestLab is an independent project, not affiliated with or endorsed by them.</sub></p>
