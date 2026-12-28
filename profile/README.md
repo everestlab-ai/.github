@@ -27,7 +27,7 @@ Open-source tools for people who run their own servers. Developed by [Ondrej Gom
 - **Open source.** MIT licence. Nothing is for sale.
 
 <p align="center">
-  <a href="https://everestlab.ai">everestlab.ai</a> (coming soon) · <a href="mailto:hello@everestlab.ai">hello@everestlab.ai</a> · Made in Dublin, Ireland
+  <a href="https://everestlab.ai">everestlab.ai</a> · <a href="mailto:hello@everestlab.ai">hello@everestlab.ai</a> · Made in Dublin, Ireland
 </p>
 
 <p align="center"><sub>Proxmox® is a registered trademark of Proxmox Server Solutions GmbH. These are independent projects, not affiliated with or endorsed by them.</sub></p>
