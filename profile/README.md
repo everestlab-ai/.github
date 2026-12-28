@@ -7,35 +7,27 @@
 
 <h1 align="center">EverestLab</h1>
 
-<p align="center"><b>Know before you change. Prove after.</b></p>
+<p align="center"><b>See it. Change it safely. Find the cracks.</b></p>
 
 ---
 
-EverestLab is self-hosted software for Proxmox VE and Proxmox Backup Server. Today it records what changed and when, and restores your backups in a sandbox to prove that they boot. Later it will show what a planned change affects and rehearse it on a copy restored from your own backups.
+Open-source tools for people who run their own servers. Developed by [Ondrej Gomola](https://ondrejgomola.com) in a real homelab in Dublin.
 
-It runs on your hardware and is operated by your own IT. Nothing is sent to us.
-
-### The expedition
-
-| | Module | What it does | Status |
+| | Tool | What it does | Status |
 |---|---|---|---|
-| 📓 | **Logbook** | Read-only snapshots turned into one change timeline: what changed, when, and where | works |
-| 🫁 | **Oxygen Check** | Restores backups into an isolated network on a schedule and proves they boot | works, early |
-| 🌤️ | **Weather Window** | Before a change: what it affects, what to check, how to roll back | planned |
-| 🧗 | **Rotation** | Tries a planned change on a sandbox copy restored from backup first | planned |
-| ↩️ | **Turnaround** | A failed rehearsal says turn back, with the rollback ready | planned |
-| 🏔️ | **Summit Report** | Signed evidence for auditors, insurers and NIS2 | next |
+| 🔭 | **[Labsight](https://github.com/ojplayerone/labsight)** | See your whole lab from one place: a self-hosted dashboard for Proxmox, UniFi, Docker, backups, storage and power | ready to use |
+| 🫁 | **SouthCol** | Check your oxygen before the summit: records every change in Proxmox VE and restores your backups in a sandbox to prove that they boot | works on one real cluster, source not public yet |
+| 🧊 | **Crevasse** | Find the cracks before you fall in: security checks for small infrastructure, with a focus on post-quantum security | in design |
 
-### Principles
+### The same rules for all three
 
-**Simple:** one service, a clear UI, plain language. **Quality:** fewer features, each tested on real infrastructure. **Secure by design:** read-only by default, least-privilege tokens, rehearsals only in isolated networks, no telemetry.
-
-### Status
-
-Pre-alpha. Logbook and Oxygen Check run on one real cluster. A beta is planned for 2027.
+- **Your data stays with you.** Everything runs on your own servers. No telemetry.
+- **Read first.** Access tokens that can only read. SouthCol's restore tests have their own token, for a sandbox.
+- **Honest about limits.** "Works" means that it has run on a real cluster.
+- **Open source.** MIT licence. Nothing is for sale.
 
 <p align="center">
-  <a href="https://everestlab.ai">everestlab.ai</a> (coming soon) · <a href="mailto:hello@everestlab.ai">hello@everestlab.ai</a> · Built in Dublin, Ireland
+  <a href="https://everestlab.ai">everestlab.ai</a> (coming soon) · <a href="mailto:hello@everestlab.ai">hello@everestlab.ai</a> · Made in Dublin, Ireland
 </p>
 
-<p align="center"><sub>Proxmox® is a registered trademark of Proxmox Server Solutions GmbH. EverestLab is an independent project, not affiliated with or endorsed by them.</sub></p>
+<p align="center"><sub>Proxmox® is a registered trademark of Proxmox Server Solutions GmbH. These are independent projects, not affiliated with or endorsed by them.</sub></p>
