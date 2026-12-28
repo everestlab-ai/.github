@@ -17,12 +17,12 @@ Open-source tools for people who run their own servers. Developed by [Ondrej Gom
 |---|---|---|---|
 | 🔭 | **[Labsight](https://github.com/ojplayerone/labsight)** | See your whole lab from one place: a self-hosted dashboard for Proxmox, UniFi, Docker, backups, storage and power | ready to use |
 | 🫁 | **SouthCol** | Check your oxygen before the summit: records every change in Proxmox VE and restores your backups in a sandbox to prove that they boot | works on one real cluster, source not public yet |
-| 🧊 | **Crevasse** | Find the cracks before you fall in: security checks for small infrastructure, with a focus on post-quantum security | in design |
+| 🧊 | **Crevasse** | Find the cracks before you fall in: daily security checks for small infrastructure: post-quantum encryption and known vulnerabilities | works on one real cluster, in testing, source not public yet |
 
 ### The same rules for all three
 
 - **Your data stays with you.** Everything runs on your own servers. No telemetry.
-- **Read first.** Access tokens that can only read. SouthCol's restore tests have their own token, for a sandbox.
+- **Read first.** Access tokens that can only read. SouthCol's restore tests have their own token, for a sandbox. Crevasse doesn't sign in to your systems at all.
 - **Honest about limits.** "Works" means that it has run on a real cluster.
 - **Open source.** MIT licence. Nothing is for sale.
 
